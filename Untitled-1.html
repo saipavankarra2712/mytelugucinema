@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyTeluguCinema</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My<span>Telugu</span>Cinema</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#heroes">Our Heroes</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section - Full-Width Hero Slideshow -->
+    <section class="hero-carousel" id="home">
+        <div class="carousel-slides" id="heroCarousel">
+            <div class="carousel-slide active" style="background-image: url('https://media.themoviedb.org/t/p/w1920_and_h800_multi_faces/whNjsTOUVg2lZLCKgGhnACnmV8E.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption">
+                    <p class="subtitle">WELCOME TO THE WORLD OF TOLLYWOOD</p>
+                    <h1>Experience The Magic Of <span>Telugu Cinema</span></h1>
+                    <p>From epic blockbusters like Baahubali &amp; RRR to mass entertainers like Pushpa, celebrate the grandeur of Tollywood.</p>
+                    <a href="#about" class="btn">Explore Tollywood</a>
+                </div>
+            </div>
+
+            <div class="carousel-slide" style="background-image: url('https://media.themoviedb.org/t/p/w1920_and_h800_multi_faces/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption">
+                    <p class="subtitle">PAN-INDIA BLOCKBUSTERS</p>
+                    <h1>Iconic Stars &amp; <span>Unforgettable Stories</span></h1>
+                    <p>Discover Mahesh Babu, Prabhas, Jr NTR, Ram Charan, Allu Arjun, and Pawan Kalyan in their biggest theatrical spectacles.</p>
+                    <a href="#heroes" class="btn">Meet Our Heroes</a>
+                </div>
+            </div>
+
+            <div class="carousel-slide" style="background-image: url('https://media.themoviedb.org/t/p/w1920_and_h800_multi_faces/7jGItf7idJsBm9QTNoTNTU3KiGe.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption">
+                    <p class="subtitle">NOW SHOWING &amp; UPCOMING</p>
+                    <h1>Theatrical <span>Grandeur</span> Awaits</h1>
+                    <p>Stay updated with the latest trailers, box office hits, and timeless Telugu cinema classics.</p>
+                    <a href="#movies" class="btn">Explore Movies</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control prev" id="prevSlide" aria-label="Previous slide">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel-control next" id="nextSlide" aria-label="Next slide">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="carousel-indicators" id="carouselIndicators">
+            <button class="indicator active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="indicator" data-slide="1" aria-label="Slide 2"></button>
+            <button class="indicator" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <div class="marquee-container">
+        <div class="marquee-track">
+            <span class="marquee-pill"><i class="fa-solid fa-film"></i> Baahubali: The Conclusion</span>
+            <span class="marquee-pill"><i class="fa-solid fa-fire"></i> RRR - Rise Roar Revolt</span>
+            <span class="marquee-pill"><i class="fa-solid fa-star"></i> Pushpa 2: The Rule</span>
+            <span class="marquee-pill"><i class="fa-solid fa-rocket"></i> Kalki 2898 AD</span>
+            <span class="marquee-pill"><i class="fa-solid fa-bolt"></i> Devara: Part 1</span>
+            <span class="marquee-pill"><i class="fa-solid fa-crown"></i> Guntur Kaaram</span>
+            <span class="marquee-pill"><i class="fa-solid fa-film"></i> Baahubali: The Conclusion</span>
+            <span class="marquee-pill"><i class="fa-solid fa-fire"></i> RRR - Rise Roar Revolt</span>
+            <span class="marquee-pill"><i class="fa-solid fa-star"></i> Pushpa 2: The Rule</span>
+            <span class="marquee-pill"><i class="fa-solid fa-rocket"></i> Kalki 2898 AD</span>
+        </div>
+    </div>
+
+    <!-- About Section with 3D Card Slideshow & Event Delegation Color Switcher -->
+    <section class="about-showcase section" id="about">
+        <ul class="bg-circles" aria-hidden="true">
+            <li></li><li></li><li></li><li></li><li></li>
+            <li></li><li></li><li></li><li></li>
+        </ul>
+
+        <div class="about-glass-card">
+            <div class="about-info">
+                <p class="subtitle">WHO WE ARE</p>
+                <h2>About <span class="highlight-text">MyTeluguCinema</span></h2>
+                <p>
+                    MyTeluguCinema is the ultimate destination for <span class="movie-night">Tollywood</span> lovers.
+                    Explore your favourite superstars, discover pan-India blockbusters, and celebrate the rich legacy of Telugu entertainment.
+                </p>
+                <p>
+                    Use the theme buttons below (powered by JavaScript Event Delegation) to switch the About section's colour palette, and drag or scroll the 3D hero card deck!
+                </p>
+
+                <!-- Color Switcher Buttons (Event Delegation) -->
+                <div class="color-switcher" id="aboutColorSwitcher">
+                    <button class="color-btn active" data-color="#1c1c2e" data-accent="#d6a344">Gold Classic</button>
+                    <button class="color-btn" data-color="#2a1b3d" data-accent="#ff3cac">Royal Purple</button>
+                    <button class="color-btn" data-color="#2b1215" data-accent="#e63946">Mass Crimson</button>
+                    <button class="color-btn" data-color="#0f2027" data-accent="#2b86c5">Ocean Blue</button>
+                </div>
+            </div>
+
+            <!-- 3D Stacked Card Slideshow (Swiper) -->
+            <div class="about-swiper-wrapper">
+                <div class="swiper aboutSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide" style="background-image: url('https://media.themoviedb.org/t/p/w276_and_h350_face/fcxgYi1h6vywacUg8asM6S0IIhf.jpg');">
+                            <div class="slide-label">
+                                <h3>Mahesh Babu</h3>
+                                <p>Superstar</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide" style="background-image: url('https://media.themoviedb.org/t/p/w276_and_h350_face/u6RVP8ukgLaymeoi5VmX0JRAcCn.jpg');">
+                            <div class="slide-label">
+                                <h3>Prabhas</h3>
+                                <p>Rebel Star</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide" style="background-image: url('https://media.themoviedb.org/t/p/w276_and_h350_face/5ycQgZ3SPUa12bq0yn1jpToBq9X.jpg');">
+                            <div class="slide-label">
+                                <h3>Jr NTR</h3>
+                                <p>Man of Masses</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide" style="background-image: url('https://media.themoviedb.org/t/p/w276_and_h350_face/twGqYUCR0Yh33j3TcgRTZRBRhTd.jpg');">
+                            <div class="slide-label">
+                                <h3>Ram Charan</h3>
+                                <p>Global Star</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide" style="background-image: url('https://media.themoviedb.org/t/p/w276_and_h350_face/T0for90ZpP77Fbz1Tptjn8kqms.jpg');">
+                            <div class="slide-label">
+                                <h3>Allu Arjun</h3>
+                                <p>Icon Star</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide" style="background-image: url('https://media.themoviedb.org/t/p/w276_and_h350_face/5vbrrJgkH79UV4PSQupwc8TFw8i.jpg');">
+                            <div class="slide-label">
+                                <h3>Pawan Kalyan</h3>
+                                <p>Power Star</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heroes Section -->
+    <section class="heroes section" id="heroes">
+        <div class="section-heading">
+            <p>MEET THE STARS</p>
+            <h2>Our Telugu Heroes</h2>
+            <span>Explore your favourite Tollywood stars</span>
+        </div>
+
+        <div class="hero-grid" id="heroGrid">
+
+            <div class="hero-card">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/qvBt4YLy274ZmoMAfVlwmHkjVkq.jpg"
+                     alt="Mahesh Babu - Guntur Kaaram">
+                <div class="hero-info">
+                    <h3>Mahesh Babu</h3>
+                    <p>Superstar • Guntur Kaaram</p>
+                    <button class="favorite-btn" data-action="favorite">
+                        <i class="fa-regular fa-heart"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg"
+                     alt="Prabhas - Kalki 2898 AD">
+                <div class="hero-info">
+                    <h3>Prabhas</h3>
+                    <p>Rebel Star • Kalki 2898 AD</p>
+                    <button class="favorite-btn" data-action="favorite">
+                        <i class="fa-regular fa-heart"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/lQfuaXjANoTsdx5iS0gCXlK9D2L.jpg"
+                     alt="Jr NTR - Devara Part 1">
+                <div class="hero-info">
+                    <h3>Jr NTR</h3>
+                    <p>Man of Masses • Devara</p>
+                    <button class="favorite-btn" data-action="favorite">
+                        <i class="fa-regular fa-heart"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg"
+                     alt="Ram Charan - Game Changer">
+                <div class="hero-info">
+                    <h3>Ram Charan</h3>
+                    <p>Global Star • Game Changer</p>
+                    <button class="favorite-btn" data-action="favorite">
+                        <i class="fa-regular fa-heart"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/1T21FblunT0y8fz7YaW8JMYgUKm.jpg"
+                     alt="Allu Arjun - Pushpa 2 The Rule">
+                <div class="hero-info">
+                    <h3>Allu Arjun</h3>
+                    <p>Icon Star • Pushpa 2</p>
+                    <button class="favorite-btn" data-action="favorite">
+                        <i class="fa-regular fa-heart"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/oWOJ4VMyF92IEcTmrQO0xFDqeyk.jpg"
+                     alt="Pawan Kalyan - They Call Him OG">
+                <div class="hero-info">
+                    <h3>Pawan Kalyan</h3>
+                    <p>Power Star • They Call Him OG</p>
+                    <button class="favorite-btn" data-action="favorite">
+                        <i class="fa-regular fa-heart"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="section-heading">
+            <p>WHAT WE OFFER</p>
+            <h2>Our Cinema Services</h2>
+            <span>Everything about Telugu entertainment in one place</span>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <i class="fa-solid fa-film"></i>
+                <h3>Movie Updates</h3>
+                <p>Get the latest Telugu movie announcements and release updates.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-circle-play"></i>
+                <h3>Trailers & Teasers</h3>
+                <p>Explore exciting movie trailers, teasers and promotional videos.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-star"></i>
+                <h3>Movie Reviews</h3>
+                <p>Discover movie reviews, ratings and audience opinions.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-music"></i>
+                <h3>Music & Songs</h3>
+                <p>Explore popular Telugu songs and movie music highlights.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-newspaper"></i>
+                <h3>Celebrity News</h3>
+                <p>Stay updated with hero news, interviews and cinema events.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Box Office</h3>
+                <p>Explore movie collections and box office performance updates.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section class="movies section" id="movies">
+        <div class="section-heading">
+            <p>EXPLORE CINEMA</p>
+            <h2>Popular Telugu Movies</h2>
+            <span>Explore movies across different genres</span>
+        </div>
+
+        <div class="filter-buttons" id="movieFilters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="action">Action</button>
+            <button class="filter-btn" data-category="drama">Drama</button>
+            <button class="filter-btn" data-category="thriller">Thriller</button>
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+
+            <div class="movie-card" data-category="action">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg"
+                     alt="RRR movie poster">
+                <div class="movie-info">
+                    <h3>RRR</h3>
+                    <p>Action / Drama</p>
+                </div>
+            </div>
+
+            <div class="movie-card" data-category="action">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/4DpNRjV7ITZ1GzCvrvCk86th0w.jpg"
+                     alt="Pushpa movie poster">
+                <div class="movie-info">
+                    <h3>Pushpa</h3>
+                    <p>Action / Thriller</p>
+                </div>
+            </div>
+
+            <div class="movie-card" data-category="drama">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/21sC2assImQIYCEDA84Qh9d1RsK.jpg"
+                     alt="Baahubali 2 movie poster">
+                <div class="movie-info">
+                    <h3>Baahubali 2</h3>
+                    <p>Action / Drama</p>
+                </div>
+            </div>
+
+            <div class="movie-card" data-category="thriller">
+                <img src="https://media.themoviedb.org/t/p/w600_and_h900_face/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg"
+                     alt="Salaar movie poster">
+                <div class="movie-info">
+                    <h3>Salaar</h3>
+                    <p>Action / Thriller</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Latest Updates -->
+    <section class="updates section" id="updates">
+        <div class="section-heading">
+            <p>STAY CONNECTED</p>
+            <h2>Latest Cinema Updates</h2>
+        </div>
+
+        <div class="update-box">
+            <i class="fa-solid fa-bullhorn"></i>
+            <div>
+                <h3>Latest Tollywood News</h3>
+                <p>Stay connected with upcoming movies, new announcements and celebrity updates.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+            <span>We would love to hear from you</span>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>My<span>Telugu</span>Cinema</h2>
+        <p>Your Ultimate Destination for Telugu Cinema.</p>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <p class="copyright">
+            © 2026 MyTeluguCinema. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
